@@ -1,7 +1,7 @@
 import spacy 
 from textblob import TextBlob
 
-with open("Python_for_NLP\Projects\Text.txt") as file:
+with open("Text.txt") as file:
   text = file.read()
 
 nlp = spacy.load("en_core_web_sm")
