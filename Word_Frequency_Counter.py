@@ -6,7 +6,7 @@ from collections import Counter
 # Finding common words using Counter:
 
 # making sure that we have no stoprwords or digits, to have a usable text
-with open("Python_for_NLP/Projects/Text_clearer/messy_text.txt", "r") as file:
+with open("messy_text.txt", "r") as file:
   text = file.read()
 
 tokenized_w = nltk.word_tokenize(text)
